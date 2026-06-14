@@ -89,9 +89,9 @@ def build_lora_run_and_export_controls(
 
     with gr.Row():
         resume_checkpoint_dir = gr.Textbox(
-            label="Resume Checkpoint",
+            label=t("training.resume_checkpoint_label"),
             placeholder="./lora_output/checkpoints/epoch_200",
-            info="Directory of a saved LoRA checkpoint to resume from",
+            info=t("training.resume_checkpoint_info"),
             elem_classes=["has-info-container"],
         )
 

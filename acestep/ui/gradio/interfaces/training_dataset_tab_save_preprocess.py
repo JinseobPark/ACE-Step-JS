@@ -62,10 +62,10 @@ def build_dataset_save_and_preprocess_controls() -> dict[str, object]:
 
     with gr.Row():
         preprocess_mode = gr.Dropdown(
-            label="Preprocess For",
+            label=t("training.preprocess_for_label"),
             choices=["LoRA", "LoKr"],
             value="LoRA",
-            info="LoRA keeps compatibility mode; LoKr uses per-sample source-style context.",
+            info=t("training.preprocess_for_info"),
             elem_classes=["has-info-container"],
         )
 

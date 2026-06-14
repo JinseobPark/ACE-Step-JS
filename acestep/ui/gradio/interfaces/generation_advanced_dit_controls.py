@@ -187,8 +187,8 @@ def build_dit_controls(ui_config: dict[str, Any], think_enabled: bool = False) -
                 maximum=2048,
                 value=_gpu_config.mlx_vae_chunk_size,
                 step=64,
-                label="MLX VAE Chunk Size",
-                info="Larger = faster decode but more memory. Auto-detected based on your system.",
+                label=t("generation.mlx_vae_chunk_size_label"),
+                info=t("generation.mlx_vae_chunk_size_info"),
                 elem_classes=["has-info-container"],
             )
     return {

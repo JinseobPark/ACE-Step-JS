@@ -33,7 +33,7 @@ def build_cover_strength_controls() -> dict[str, Any]:
         no_fsq = gr.Checkbox(
             label="no_fsq",
             value=False,
-            info="Use source-audio latents directly instead of FSQ-quantized audio codes.",
+            info=t("generation.no_fsq_info"),
         )
     cover_noise_strength = gr.Slider(
         minimum=0.0,
@@ -147,18 +147,18 @@ def build_repainting_controls() -> dict[str, Any]:
             )
         with gr.Row():
             repaint_mode = gr.Dropdown(
-                label="Repaint Mode",
+                label=t("generation.repaint_mode_label"),
                 choices=["conservative", "balanced", "aggressive"],
                 value="balanced",
-                info="conservative=preserve source, aggressive=full regeneration",
+                info=t("generation.repaint_mode_info"),
             )
             repaint_strength = gr.Slider(
-                label="Repaint Strength",
+                label=t("generation.repaint_strength_label"),
                 minimum=0.0,
                 maximum=1.0,
                 step=0.05,
                 value=0.5,
-                info="0=conservative, 1=aggressive (balanced mode only)",
+                info=t("generation.repaint_strength_info"),
             )
         repaint_strength_memory = gr.State(value=0.5)
     return {

@@ -81,17 +81,17 @@ def build_dataset_scan_and_settings_controls() -> dict[str, object]:
             )
 
             format_lyrics = gr.Checkbox(
-                label="Format Lyrics (LM)",
+                label=t("training.format_lyrics_label"),
                 value=False,
-                info="Use LM to format/structure user-provided lyrics from .txt files (coming soon)",
+                info=t("training.format_lyrics_info"),
                 elem_classes=["has-info-container"],
                 interactive=False,
             )
 
             transcribe_lyrics = gr.Checkbox(
-                label="Transcribe Lyrics (LM)",
+                label=t("training.transcribe_lyrics_label"),
                 value=False,
-                info="Use LM to transcribe lyrics from audio (coming soon)",
+                info=t("training.transcribe_lyrics_info"),
                 elem_classes=["has-info-container"],
                 interactive=False,
             )

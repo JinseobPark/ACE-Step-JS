@@ -274,7 +274,18 @@
     "mp3_bitrate_label": "MP3 Bitrate",
     "mp3_bitrate_info": "MP3 encoding bitrate.",
     "mp3_sample_rate_label": "MP3 Sample Rate",
-    "mp3_sample_rate_info": "MP3 encoding sample rate. Choose 44.1 kHz or 48 kHz."
+    "mp3_sample_rate_info": "MP3 encoding sample rate. Choose 44.1 kHz or 48 kHz.",
+    "mlx_vae_chunk_size_label": "MLX VAE Chunk Size",
+    "mlx_vae_chunk_size_info": "Larger = faster decode but more memory. Auto-detected based on your system.",
+    "no_fsq_info": "Use source-audio latents directly instead of FSQ-quantized audio codes.",
+    "repaint_mode_label": "Repaint Mode",
+    "repaint_mode_info": "conservative=preserve source, aggressive=full regeneration",
+    "repaint_strength_label": "Repaint Strength",
+    "repaint_strength_info": "0=conservative, 1=aggressive (balanced mode only)",
+    "retake_label": "Retake",
+    "edit_label": "Edit",
+    "source_caption_label": "source caption",
+    "source_lyrics_label": "source lyrics"
   },
   "results": {
     "title": "🎵 Results",
@@ -301,7 +312,8 @@
     "restore_params_btn": "↙️ Apply These Settings to UI (Restore Batch Parameters)",
     "batch_results_title": "📁 Batch Results & Generation Details",
     "all_files_label": "📁 All Generated Files (Download)",
-    "generation_details": "Generation Details"
+    "generation_details": "Generation Details",
+    "lrc_download_label": "LRC Download"
   },
   "messages": {
     "no_audio_to_save": "❌ No audio to save",
@@ -505,7 +517,15 @@
     "export_lokr_btn": "📦 Export LoKr",
     "lokr_checkpoint_epoch": "Checkpoint Epoch",
     "lokr_checkpoint_epoch_info": "Select a specific epoch checkpoint to export, or keep Latest (auto).",
-    "refresh_epochs_btn": "↻ Refresh Epochs"
+    "refresh_epochs_btn": "↻ Refresh Epochs",
+    "preprocess_for_label": "Preprocess For",
+    "preprocess_for_info": "LoRA keeps compatibility mode; LoKr uses per-sample source-style context.",
+    "format_lyrics_label": "Format Lyrics (LM)",
+    "format_lyrics_info": "Use LM to format/structure user-provided lyrics from .txt files (coming soon)",
+    "transcribe_lyrics_label": "Transcribe Lyrics (LM)",
+    "transcribe_lyrics_info": "Use LM to transcribe lyrics from audio (coming soon)",
+    "resume_checkpoint_label": "Resume Checkpoint",
+    "resume_checkpoint_info": "Directory of a saved LoRA checkpoint to resume from"
   },
   "help": {
     "btn_label": "?",

@@ -72,7 +72,7 @@ def _create_audio_column(n, visible=True):
                     variant="secondary", size="sm"
                 )
             lrc_download_file = gr.File(
-                label="LRC Download",
+                label=t("results.lrc_download_label"),
                 visible=False,
                 interactive=False,
             )

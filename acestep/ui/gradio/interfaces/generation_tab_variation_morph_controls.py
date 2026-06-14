@@ -13,6 +13,7 @@ from typing import Any
 import gradio as gr
 
 from acestep.ui.gradio.help_content import create_help_button
+from acestep.ui.gradio.i18n import t
 
 
 def build_variation_morph_controls() -> dict[str, Any]:
@@ -38,7 +39,7 @@ def build_variation_morph_controls() -> dict[str, Any]:
             with gr.Column(scale=1, min_width=200) as flow_edit_column:
                 with gr.Row():
                     retake_enabled = gr.Checkbox(
-                        label="Retake", value=False, scale=8,
+                        label=t("generation.retake_label"), value=False, scale=8,
                     )
                     create_help_button("generation_retake")
                 with gr.Group(visible=False) as retake_panel:
@@ -66,7 +67,7 @@ def build_variation_morph_controls() -> dict[str, Any]:
             with gr.Column(scale=1, min_width=200):
                 with gr.Row():
                     flow_edit_morph = gr.Checkbox(
-                        label="Edit", value=False, scale=8,
+                        label=t("generation.edit_label"), value=False, scale=8,
                     )
                     create_help_button("generation_edit")
                 with gr.Group(visible=False) as morph_panel:
@@ -77,12 +78,12 @@ def build_variation_morph_controls() -> dict[str, Any]:
                         )
                     with gr.Row(equal_height=False):
                         flow_edit_source_caption = gr.Textbox(
-                            label="source caption",
+                            label=t("generation.source_caption_label"),
                             placeholder="Describe the ORIGINAL audio.",
                             lines=4, max_lines=8, scale=1,
                         )
                         flow_edit_source_lyrics = gr.Textbox(
-                            label="source lyrics",
+                            label=t("generation.source_lyrics_label"),
                             placeholder="Original lyrics; top-level lyrics is the target.",
                             lines=4, max_lines=8, scale=1,
                         )

@@ -228,7 +228,9 @@ def main():
     parser.add_argument(
         "--language",
         type=str,
-        default="en",
+        # Default to the LANGUAGE env var (loaded from .env), falling back to
+        # Korean for this fork. CLI --language or .env LANGUAGE still override.
+        default=os.environ.get("LANGUAGE", "ko"),
         choices=[language[0] for language in available_languages],
         help="UI language:\n  "
         + "\n  ".join(
